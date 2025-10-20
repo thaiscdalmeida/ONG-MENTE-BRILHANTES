@@ -1,0 +1,42 @@
+/* ======== ESTILO GERAL ======== */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  background: #FFF8E1; /* amarelo pastel */
+  color: #333;
+  line-height: 1.6;
+  transition: background 0.3s ease-in-out;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+  background: linear-gradient(90deg, #FFA726, #FB8C00);
+  color: white;
+  padding: 25px 10px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  margin: 5px 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header h1 span {
+  color: #FFF3E0;
+  font-weight: 600;
+}
+
+/* ======== NAVEGAÇÃO ======== */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+  margin: 15px 0 0;
+  flex-wrap: wrap;
+}
+
+nav a {
